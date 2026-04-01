@@ -1,0 +1,3 @@
+banana, yellow, 7
+l, ;, '
+deagonfuit, pink on the outside and white in the inside, 5
